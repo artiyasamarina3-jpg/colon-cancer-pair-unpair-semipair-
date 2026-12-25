@@ -1,0 +1,8 @@
+{
+  "name": "ColoXAI: Explainable Multimodal Colon Cancer Framework",
+  "description": "Explainable multimodal AI workbench for colorectal cancer diagnosis integrating Histopathology (EfficientNet), Colonoscopy (MobileViT), and Transcriptomics RNA-seq (MLP) across Unpaired, Semi-Paired, and Paired learning regimes on TCGA-COAD and Kvasir cohorts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
